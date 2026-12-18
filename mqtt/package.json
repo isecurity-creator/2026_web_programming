@@ -1,5 +1,17 @@
 {
+  "name": "mqtt-play",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node mqtt_broker.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
   "dependencies": {
-    "aedes": "^2.1.0"
+    "aedes": "^2.1.0",
+    "mqtt": "^5.18.0"
   }
 }
